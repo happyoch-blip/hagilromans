@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>로마서 강해 모음</title>
+<meta name="claude:search" content="하길교회 성경강해기도회 로마서 강의를 1강부터 순서대로 모아 둔 페이지입니다. 왼쪽 목록에서 강의를 고르면 유튜브 강의 영상과 그 강의의 노트 요약을 함께 볼 수 있습니다. 짙은 와인색 표지와 밝은 본문으로 된 강의 아카이브, 설교·성경공부 모음집 형태입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--wine:#5b1f2e;--wine2:#3d121e;--bg:light-dark(#f6f2ee,#17120f);--card:light-dark(#fff,#221b18);--ink:light-dark(#241a17,#f1e9e4);--mute:light-dark(#6f625c,#b3a59d);--line:light-dark(#e4dad3,#3a2e29);--acc:light-dark(#1f7f74,#5cc3b5);--soft:light-dark(#f3e7ea,#33212a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+h1,h2,h3{font-family:"Noto Serif KR",serif;line-height:1.2;margin:0}
+a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--wine);color:#fbeff1;padding:28px 20px 30px}
+.top .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px}
+.top h1{font-size:clamp(32px,5vw,48px);font-weight:800}
+.top p{margin:6px 0 0;color:#e7c9cf;font-size:15px}
+.top .stat{display:flex;gap:22px;font-size:14px;color:#e7c9cf}
+.top .stat b{display:block;font:800 26px/1.1 "Noto Serif KR",serif;color:#fff}
+</style>
+<header class="top">
+  <div class="in">
+    <div>
+      <h1>로마서 강해 모음</h1>
+      <p>하길교회 성경강해기도회 · 2026년 4월 ~ 12월 · 영상과 강의 노트를 함께</p>
+    </div>
+    <div class="stat">
+      <div><b id="nLec">13</b>강의</div>
+      <div><b id="nVid">10</b>영상</div>
+      <div><b id="nNote">9</b>노트 요약</div>
+    </div>
+  </div>
+</header>
+
+<style>
+.wrap{max-width:1240px;margin:0 auto;padding:22px 16px 60px;display:grid;grid-template-columns:280px minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}}
+.list{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+@media(max-width:900px){.list{position:static;max-height:none;display:flex;overflow-x:auto;gap:6px;padding:8px;scroll-snap-type:x mandatory}}
+.list h2{font:700 13px/1 Pretendard,sans-serif;color:var(--mute);padding:10px 10px 8px}
+@media(max-width:900px){.list h2{display:none}}
+.it{display:grid;grid-template-columns:42px minmax(0,1fr);gap:10px;align-items:center;width:100%;text-align:left;border:0;background:none;padding:9px 10px;border-radius:10px;cursor:pointer;min-height:52px}
+@media(max-width:900px){.it{flex:none;width:200px;scroll-snap-align:start;border:1px solid var(--line)}}
+.it:hover{background:var(--soft)}
+.it[aria-current=true]{background:var(--wine);color:#fff}
+.it .n{font:800 18px/1 "Noto Serif KR",serif;text-align:center}
+.it .t{font-size:14px;font-weight:600;line-height:1.35}
+.it .s{display:block;font-size:12px;font-weight:400;color:var(--mute);margin-top:2px}
+.it[aria-current=true] .s{color:#ecd0d6}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:99px;margin-left:4px;vertical-align:1px;background:var(--soft);color:var(--mute);font-weight:600}
+.it[aria-current=true] .tag{background:rgba(255,255,255,.18);color:#fff}
+.seen{color:var(--acc);font-weight:800}
+.it[aria-current=true] .seen{color:#9ff0e3}
+</style>
+
+<div class="wrap">
+  <nav class="list" id="list" aria-label="강의 목록"><h2>강의 목록</h2></nav>
+
+  <main id="main">
+<style>
+.player{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:var(--wine2);color:#fff}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.face{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(18px,4vw,36px);text-decoration:none;color:#fff;background:radial-gradient(120% 90% at 85% 20%,#8a3346 0,#5b1f2e 45%,#2b0c15 100%)}
+.face .big{font:800 clamp(56px,12vw,120px)/.9 "Noto Serif KR",serif;opacity:.95}
+.face .big small{font-size:.32em;margin-left:6px;font-weight:600;opacity:.8}
+.face .row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.play{width:72px;height:72px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none;transition:transform .15s}
+.face:hover .play{transform:scale(1.07)}
+.play::after{content:"";border-left:22px solid var(--wine);border-top:14px solid transparent;border-bottom:14px solid transparent;margin-left:6px}
+.face .cap{font-size:15px;line-height:1.45}
+.face .cap b{display:block;font-size:18px}
+.face .cross{position:absolute;right:clamp(18px,5vw,48px);top:50%;transform:translateY(-50%);width:clamp(70px,14vw,140px);opacity:.16}
+.novid{background:repeating-linear-gradient(135deg,#3d121e 0 14px,#46172380 14px 28px)}
+.novid .cap{max-width:520px}
+.ctl{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:12px 0 0;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;font-size:15px}
+.btn:hover{border-color:var(--wine)}
+.btn[disabled]{opacity:.4;cursor:default}
+.btn.pri{background:var(--wine);color:#fff;border-color:var(--wine)}
+.btn.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+</style>
+    <section aria-label="강의 영상">
+      <div class="player" id="player"></div>
+      <div class="ctl">
+        <button class="btn" id="prev">← 이전 강의</button>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn" id="seen">✓ 들은 강의로 표시</button>
+          <a class="btn" id="yt" target="_blank" rel="noopener">유튜브에서 열기 ↗</a>
+        </div>
+        <button class="btn pri" id="next">다음 강의 →</button>
+      </div>
+    </section>
+
+<style>
+.note{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-top:20px;padding:clamp(18px,3vw,32px)}
+.meta{font-size:14px;color:var(--mute);display:flex;gap:6px 14px;flex-wrap:wrap}
+.meta span{white-space:nowrap}
+.note h2{font-size:clamp(26px,3.6vw,36px);margin:8px 0 6px;color:light-dark(var(--wine),#f0c3cc)}
+.verse{display:inline-block;background:var(--soft);color:light-dark(var(--wine),#f0c3cc);font-weight:700;padding:4px 12px;border-radius:99px;font-size:15px}
+.lead{font-size:17px;margin:16px 0 4px;max-width:70ch}
+.pts{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.pts li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;max-width:72ch}
+.pts li::before{content:counter(p);counter-increment:p;font:800 15px/28px "Noto Serif KR",serif;color:#fff;background:var(--wine);border-radius:50%;width:28px;height:28px;text-align:center}
+.pts{counter-reset:p}
+.pts b{color:light-dark(var(--wine),#f0c3cc)}
+.key{margin:22px 0 0;padding:14px 18px;border-left:4px solid var(--acc);background:light-dark(#eef7f5,#1b2a28);border-radius:0 10px 10px 0;max-width:72ch}
+.key small{display:block;font-size:12px;color:var(--mute);font-weight:700;margin-bottom:2px}
+.tl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:18px 0 4px;position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.tl div{position:relative;text-align:center;font-size:12px;line-height:1.35;color:var(--mute);padding-top:24px}
+.tl div::before{content:"";position:absolute;left:50%;top:3px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--card);border:3px solid var(--wine)}
+.tl b{display:block;color:var(--ink);font-size:13px}
+.empty{color:var(--mute);margin:16px 0 0}
+.dl{background:var(--wine);color:#fff;border-color:var(--wine)}.dl small{opacity:.75;font-size:12px}.dl:hover{background:var(--wine2)}
+.src{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--mute)}
+</style>
+    <article class="note" id="note" aria-live="polite"></article>
+  </main>
+</div>
+
+<style>
+footer{max-width:1240px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-size:13px}
+</style>
+<footer>요약은 각 강의 노트(하길교회)를 바탕으로 정리했습니다. 각 강의의 ‘강의 노트 받기’ 버튼을 누르면 원본 노트 파일을 내려받을 수 있습니다.</footer>
+
+<script>
+{
+const L=[
+{n:1,d:'2026.4.23',v:'',r:'1:1–2:1',t:'로마서 들어가기',dl:[['본문 살펴보기 노트','1EnYd4p4wKPM4EaqWsVxtS3dqAEYgOvcj','PDF'],['로마서 장별 내용','1_SHZc8Fn77zpguuYytQcYmCRKIUhztez','PDF']],
+ lead:'로마서가 어떤 상황에서, 왜 쓰였는지 살피고 1장 본문을 한 절씩 읽어 갑니다.',
+ tl:[['AD 30–33','예수님 공생애'],['40년','로마 교회 유대인 추방'],['52–53년','네로, 유대인 귀환 허용'],['57년','로마서 집필'],['62–63년','바울 순교'],['','']],
+ pts:['<b>바울의 계획</b> — 안디옥에서 구제 헌금을 들고 예루살렘으로, 그다음 로마를 거쳐 땅끝 서바나까지 가려 함.','<b>로마 교회의 상황</b> — 유대인 성도가 추방된 동안 이방인 성도가 교회를 지켰고, 유대인이 돌아오면서 둘 사이에 갈등이 생김.','<b>편지의 목적</b> — 바울이 세우지 않은 교회에 자신과 자신이 믿는 하나님, 복음을 미리 소개하는 편지.','<b>신령한 은사 = 믿음</b> — 하나님에 대한 믿음을 가질 때 견고해지고, 신앙은 공동체 안에서 서로 위로받는 것(1:11–12).','<b>양심과 우상</b> — 하나님은 사람 안에 알 만한 것(양심)을 심어 두셨고, 하나님을 찾지 않으면 자기만의 우상을 만든다. 남을 판단하는 유대인도 예외가 아니다(2:1).'],
+ key:['1:17','복음에는 하나님의 의가 나타나서 믿음으로 믿음에 이르게 하나니 — 겨자씨 같은 믿음이 더 큰 믿음을 불러온다.']},
+{n:2,d:'2026.5.21',v:'',r:'1:1–25',t:'복음의 핵심과 하나님의 의',dl:[['2강 노트','1F8MN1RQ_1ZbEpCD_f_68aCTY4oJZrmXA','PDF']],
+ lead:'복음이 무엇인지, 왜 예수를 믿어야 하는지를 구약의 약속과 함께 논증합니다.',
+ pts:['<b>복음의 핵심</b> — 예수가 하나님의 아들이며, 그를 믿는 자에게 영생을 주신다(요 3:31–36).','<b>구약에 미리 약속된 메시아</b> — 창 3:15, 12:3, 22:18, 삼하 7장, 사 52–53장, 미 5:2, 렘 31장, 합 2:4의 약속이 예수의 부활로 증명됨.','<b>믿음과 순종은 한 짝</b> — 믿게 하셨다면 말씀에 순종하게 된다. 생각과 행동은 따로 가지 않는다.','<b>빚진 자</b> — 말씀의 깨달음이 내 마음의 평안에만 머물면 안 되고, 복음을 전해야 할 이유가 된다(1:14–15).','<b>의인과 우상</b> — 의인은 하나님의 인도하심을 믿는 자. 우상은 하나님의 자리에 놓인 것(자녀, 학벌, 돈, 명예, 관계 등)이다.'],
+ key:['1:16','내가 복음을 부끄러워하지 아니하노니 — 극소수였고 박해받던 초대교회 성도들에게 주는 선언.']},
+{n:3,d:'2026.6.11',v:'',r:'1:25–4:16',t:'의인 논쟁 — 모두 죄 아래, 믿음으로 의롭게',dl:[['3강 노트','1XkAz5eRmxB-kyYHHrjRqpigL5mllhDf0','PDF']],
+ lead:'로마서 1~4장의 큰 흐름인 ‘누가 의인인가’를 따라갑니다.',
+ pts:['<b>유대인과 이방인</b> — 유대인은 율법으로, 이방인은 양심으로 죄를 안다. 결국 모두 죄 아래 있고 의인은 하나도 없다(3:9–10).','<b>판단의 교만</b> — 율법을 가진 유대인이 남을 판단하며 하나님처럼 되려 했다. 하나님의 오래 참으심을 허락으로 오해해 회개하지 않음(2:4).','<b>마음의 할례</b> — 표면적 할례가 아니라 마음에 받는 할례가 참 할례(2:28–29).','<b>율법의 기능</b> — 내가 죄인임을 알게 하고, 내 힘으로는 안 되니 예수가 필요함을 깨닫게 한다(3:20).','<b>아브라함과 다윗</b> — 아브라함은 할례 이전에 믿음으로 의롭다 여겨졌고, 다윗은 죄가 가려진 복을 노래했다(4장).'],
+ key:['3:24','그리스도 예수 안에 있는 속량으로 말미암아 하나님의 은혜로 값없이 의롭다 하심을 얻은 자 되었느니라']},
+{n:4,d:'2026.7.10',v:'APNi-eSv0BY',len:'1:28:17',r:'4:17–21',t:'바랄 수 없는 중에 바라고 믿은 믿음',dl:[['4강 노트','1zT-6kqQ_N31TZSE99qRU-WNEZUfjyWIb','PDF']],
+ lead:'사람이 어떻게 의인이 되는가 — 아브라함의 믿음을 통해 구약과 신약을 꿰는 ‘믿음의 구조’를 봅니다.',
+ pts:['<b>아브라함이 의인이 된 과정</b> — 부르심(창 12) → 믿음으로 의(창 15) → 할례(창 17) → 이삭 번제(창 22). 행동보다 믿음이 먼저.','<b>믿음은 동의가 아니다</b> — 내가 믿을 수 없을 때, 바랄 수 없을 때 믿는 믿음.','<b>없는 것을 있게 하시는 하나님</b> — 닫힌 태를 여신 하나님이 죄인인 나에게서 ‘의’를 만들어 내신다(4:17).','<b>칼빈: 말씀은 믿음이 기댈 기초</b> — 이성과 약속이 부딪힐 때 말씀대로 버티는 것. 고집이나 소신과는 다르다.','<b>믿음은 투쟁</b> — 아브라함도 처음엔 웃었다(창 17:17). 불신앙이 주인이 되지 않게 이겨내는 것이 곧 예배.'],
+ key:['4:18','아브라함이 바랄 수 없는 중에 바라고 믿었으니']},
+{n:5,d:'2026.7.24',v:'aYAm0F9u7nk',len:'1:24:59',r:'4:23–5:5',t:'하나님과 화평, 환난에서 소망까지',dl:[['5강 노트','1W7GtgcGyx8dB9nXM1lJknx8OyBCFU0R2','PDF']],
+ lead:'믿음으로 의롭게 된 사람이 누리는 화평과, 그 뒤에 따라오는 환난의 의미를 봅니다.',
+ pts:['<b>우리를 위한 기록</b> — 아브라함이 의롭다 여겨진 이야기는 예수를 살리신 하나님을 믿는 우리를 위한 것(4:23–24).','<b>‘화평’이라는 말</b> — 원래 하나님과 사람이 대적 관계였다는 뜻. 원죄(물려받은 불순종의 본성)와 자범죄(내가 짓는 죄).','<b>대립을 푸신 십자가</b> — 예수의 죽으심으로 화평이 생기고, 실수가 있어도 죄를 줄여 가는 성화가 시작된다.','<b>환난 → 인내 → 연단 → 소망</b> — 초대교회의 평안은 걱정이 없는 상태가 아니라 박해 한가운데서도 하나님이 함께하신다는 감각.','<b>칼빈의 연단</b> — 내 믿음이 훌륭함을 증명하는 게 아니라, 버틸 수 없을 때 하나님이 나를 붙드심을 삶으로 체험하는 과정.'],
+ key:['5:5','소망이 우리를 부끄럽게 하지 아니함은 우리에게 주신 성령으로 말미암아 하나님의 사랑이 우리 마음에 부은 바 됨이니']},
+{n:6,d:'2026.8.14',v:'UWCtKtUv_D4',len:'1:23:57',r:'5:4–11',t:'연단의 목적과 하나님의 선제적 사랑',dl:[['6강 노트','1NvmF0QOKv5tY8dxN_NISAHBSNhddKvoH','PDF']],
+ lead:'구원받은 성도가 고난 속에서 어떻게 믿음으로 살아가야 하는지 다룹니다.',
+ pts:['<b>고난이 면제되지 않는 신앙</b> — 신앙의 길은 자기 십자가를 지고 주님과 함께 걷는 길.','<b>강한 믿음 vs 강한 교만</b> — “어떤 환난에도 무너지지 않는다”는 자신감은 교만. 아브라함과 욥도 흔들렸지만 끝까지 하나님 곁에 붙어 있었다.','<b>하나님의 기약</b> — 근육이 한계까지 찢어져야 자라듯, 하나님은 흔들리는 믿음을 ‘믿음의 근육’으로 단련하신다(5:6).','<b>선제적 사랑</b> — 우리가 아직 죄인일 때, 아무 공로 없을 때 먼저 죽으심으로 사랑을 확증하셨다(5:8).','<b>보혈이 더 강하다</b> — 원수였을 때도 구원하셨는데, 자녀 된 지금의 연약함 때문에 버리시겠는가. 죄책감에 눌려 구원을 의심하지 말 것.'],
+ key:['5:8','우리가 아직 죄인 되었을 때에 그리스도께서 우리를 위하여 죽으심으로 하나님께서 우리에 대한 자기의 사랑을 확증하셨느니라']},
+{n:7,d:'2026.8.28',v:'-N-ci_l_xrk',len:'1:18:15',r:'5:12–16',t:'아담과 그리스도 — 원죄와 전적인 칭의',dl:[['7강 노트','1OGspp4zDiGqSaCyzexRw6inhyM6W-7Ee','PDF']],
+ lead:'한 사람 아담으로 들어온 죄와 사망, 그리고 그 자리를 예수로 바꾸시는 복음의 구조를 봅니다.',
+ pts:['<b>원죄 = 환경(어항)</b> — 물고기가 물의 상태를 벗어날 수 없듯, 아담 이후 모든 사람이 그 영향권 안에 있다. 그 증거가 죽음.','<b>원죄론의 진짜 목적</b> — “너희는 다 죄인이다”가 아니라, 아담을 예수로 바꾸면 아무 노력 없이 예수의 의로 의인이 된다는 것.','<b>하나님의 주권</b> — 칼빈과 펠라기우스 논쟁. 믿음의 뿌리가 감정이 아니라 하나님의 선택에 있어야 흔들리지 않는다.','<b>율법의 역할</b> — 죄를 죄로 ‘명문화’한다. 죄가 죄로 드러나야 보혈이 필요해진다(5:13).','<b>과거·현재·미래의 죄 사함</b> — 예수를 떠나지 않은 자라면 넘어짐 속에서도 하나님의 용서가 있다.'],
+ key:['마무리','“우리는 무임승차했다”는 감각 — 사랑에는 원인이 없고, 부모가 자식을 사랑하듯 하나님이 우리를 택하셨다.']},
+{n:8,d:'2026.9.11',v:'geaDDPaqAOU',len:'1:32:23',r:'',t:'',dl:[]},
+{n:9,d:'2026.10.2',v:'PKFZODBuenY',len:'1:25:58',r:'5:15–21',t:'죄가 더한 곳에 은혜가 넘치다',dl:[['9강 노트','1EC7oqJAOu2HPGCtWd56lQpxJ4trEQ8o8','PDF']],
+ lead:'머리가 아담에서 예수로 바뀐 사람에게 일어나는 변화, 성화와 율법의 역할을 다룹니다.',
+ pts:['<b>머리가 바뀌면 습관이 바뀐다</b> — 아담 때문에 생긴 죄의 습관이, 예수로 바뀌면 예수의 습관을 따라간다.','<b>죄에 둥지를 틀지 않을 힘</b> — 믿어도 죄를 짓지만, 성령이 계속 찌르셔서 그 자리에 머물지 않게 하신다.','<b>성화와 영화</b> — 어제보다 오늘 조금씩 자라는 성화, 우리 노력의 부족을 주님이 채워 주시는 영화.','<b>성화의 역설</b> — 스스로 모범적이라 여기면 자람이 멈춘다(바리새인). 성화는 내 의지가 아니라 성령이 마음을 주실 때 이루어짐.','<b>율법 = 엑스레이·필터</b> — 흙탕물이 더러운 줄 모르던 사람에게 깨끗한 물을 보여 주듯, 율법은 죄를 드러낸다. 은혜는 보상이 아니다.'],
+ key:['5:20','율법이 들어온 것은 범죄를 더하게 하려 함이라 그러나 죄가 더한 곳에 은혜가 더욱 넘쳤나니']},
+{n:10,d:'2026.10.16',v:'8IlNoBfeLFU',len:'1:28:04',r:'',t:'',dl:[]},
+{n:11,d:'2026.10.30',v:'y9h_PiEEuBI',len:'1:28:24',r:'6:10–23',t:'죄의 종인가, 의의 종인가',dl:[['11강 노트','193vIv2Dmx7zcbYABI85xxkdLNyi_uH8k','PDF']],
+ lead:'죄에 대해 죽고 하나님께 대해 산 사람이 누구에게 순종하며 살아야 하는지 봅니다.',
+ pts:['<b>단번에 죽으심</b> — 죄에 반응하는 몸을 죽음 상태로 만드시고, 부활로 반응의 대상을 생명으로 바꾸셨다(6:10).','<b>거주는 해도 지배는 못 한다</b> — 죄가 우리 안에 남아 있어도 주인 노릇은 못 한다(바울·칼빈).','<b>“여길지어다”</b> — 70세에 찾을 100억 통장이 있는 사람이 오늘을 기쁘게 살듯, 예수 안에서 산 자로 여기며 살라(6:11).','<b>오뚝이 신앙</b> — 죄는 날마다 넘어뜨리러 오는데, 우리는 왜 날마다 다시 일어나 회개하면 안 되는가.','<b>자유는 어디에 목줄을 거느냐</b> — 물고기의 자유는 물속에 있다. 순종이 없는 사람은 없고 대상만 다르며, 신앙엔 중립지대가 없다.'],
+ key:['6:23','죄의 삯은 사망이요 하나님의 은사는 그리스도 예수 우리 주 안에 있는 영생이니라']},
+{n:12,d:'2026.11.13',v:'McIkh9gTirA',len:'1:24:45',r:'6:20–7:11',t:'옛 남편과의 이혼 — 율법 앞에 선 성도',dl:[['12강 노트','1I94q4B4oj6ZNGM54NUkK7PxadQEcoFGN','PDF'],['12강 노트','1II0p44GTvR99TwT7iTl_ueQ4QS9keNPv','한글 hwpx']],
+ lead:'죄에 대해 죽고 예수께 소속을 옮긴 성도가, 율법의 빛 앞에서 겪는 갈등과 성령의 이끄심을 봅니다.',
+ pts:['<b>두 갈래의 줄서기</b> — 죄에 대해 죽지 않으면 결국 사망의 줄에 선다. 예수님 편에 서는 길은 죄에 대해 죽는 것뿐이며, 원죄와 얽힌 나만의 약점을 똑바로 알아야 한다(6:20–23).','<b>혼인의 비유</b> — 배우자가 죽으면 혼인 관계가 끝나듯, 죄라는 ‘옛 남편’에 대해 죽어야 그 지배에서 벗어난다(7:1–2).','<b>양다리 신앙의 위험</b> — 죄된 본능을 정리하지 않고 예수께 나아오는 것은 영적 두 집 살림. 감춰 둔 ‘딴주머니’는 하나님이 환난을 통해서라도 끊어 내신다(7:3–4).','<b>율법 = 엑스레이</b> — 고기가 썩은 건 햇빛 탓이 아니듯, 말씀은 숨은 죄를 비출 뿐이다. 내 힘으로는 다 지킬 수 없음을 알 때 ‘영의 새로운 것’으로 섬기게 된다. 말씀을 남을 정죄하는 도구로 쓰는 것은 오용(7:5–8).','<b>양가감정과 생명의 박동</b> — 율법을 알면 옛 자아와 성령의 찔림 사이에서 흔들린다. 그러나 죄를 미워하게 되는 것 자체가 성령이 내 안에서 일하시는 증거다(7:9–11).'],
+ key:['칼빈','성도는 죄를 짓지 않는 천사가 아니라, 자기 죄를 미워하며 십자가를 향해 기어가는 투사다.']},
+{n:13,d:'2026.12.4',v:'8DiyLWUMoRw',len:'1:17:11',r:'',t:'',dl:[]}
+];
+
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const embedOK=/^https?:$/.test(location.protocol)&&!/claude|anthropic/i.test(location.hostname)&&self===top;
+let seen={};try{seen=JSON.parse(localStorage.getItem('romans-seen')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('romans-seen',JSON.stringify(seen))}catch(e){}};
+
+$('nLec').textContent=L.length;
+$('nVid').textContent=L.filter(x=>x.v).length;
+$('nNote').textContent=L.filter(x=>x.pts).length;
+
+function drawList(cur){
+  $('list').innerHTML='<h2>강의 목록</h2>'+L.map(x=>`<button class="it" data-n="${x.n}" aria-current="${x.n===cur}"><span class="n">${x.n}</span><span class="t">${x.t?esc(x.t):'로마서 '+x.n+'강'}${seen[x.n]?' <span class="seen" aria-label="들음">✓</span>':''}<span class="s">${x.d}${x.r?' · '+x.r:''}${x.v?'':'<span class="tag">노트만</span>'}${x.pts?'':'<span class="tag">영상만</span>'}</span></span></button>`).join('');
+  const a=$('list').querySelector('[aria-current=true]');a&&a.scrollIntoView({block:'nearest',inline:'nearest'});
+}
+
+const crossSvg='<svg class="cross" viewBox="0 0 60 90" aria-hidden="true"><rect x="24" y="0" width="12" height="90" fill="#fff"/><rect x="6" y="22" width="48" height="12" fill="#fff"/></svg>';
+
+function drawPlayer(x){
+  const p=$('player');
+  if(!x.v){
+    p.innerHTML=`<div class="face novid">${crossSvg}<div class="big">${x.n}<small>강</small></div><div class="cap"><b>이 강의는 유튜브 영상이 없습니다</b>재생목록은 4강(2026.7.10)부터 시작합니다. 아래 노트 요약으로 내용을 볼 수 있어요.</div></div>`;
+    $('yt').hidden=true;return;
+  }
+  const url='https://www.youtube.com/watch?v='+x.v+'&list=PLN6GkbkOqYRE';
+  $('yt').hidden=false;$('yt').href=url;
+  p.innerHTML=`<a class="face" href="${url}" target="_blank" rel="noopener" id="face">${crossSvg}<div class="big">${x.n}<small>강</small></div><div class="row"><span class="play" aria-hidden="true"></span><span class="cap"><b>${x.t?esc(x.t):'로마서 '+x.n+'강'}</b>${x.d} 성경강해기도회 · ${x.len}${embedOK?'':' · 유튜브에서 재생'}</span></div></a>`;
+  if(embedOK){
+    $('face').addEventListener('click',e=>{e.preventDefault();p.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${x.v}?autoplay=1&rel=0" title="로마서 ${x.n}강 영상" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`});
+  }
+}
+
+function drawNote(x){
+  const n=$('note');
+  let h=`<div class="meta"><span>로마서 ${x.n}강</span><span>${x.d}</span><span>하길교회</span>${x.len?'<span>영상 '+x.len+'</span>':''}</div>`;
+  if(x.pts){
+    h+=`<h2>${esc(x.t)}</h2><span class="verse">로마서 ${x.r}</span><p class="lead">${esc(x.lead)}</p>`;
+    if(x.tl)h+=`<div class="tl" aria-label="연표">${x.tl.filter(t=>t[0]).map(t=>`<div><b>${t[0]}</b>${t[1]}</div>`).join('')}</div>`;
+    h+=`<ol class="pts">${x.pts.map(p=>`<li><span>${p}</span></li>`).join('')}</ol>`;
+    h+=`<div class="key"><small>${/^\d/.test(x.key[0])?'핵심 구절 · 롬 '+x.key[0]:x.key[0]}</small>${esc(x.key[1])}</div>`;
+  }else{
+    h+=`<h2>로마서 ${x.n}강</h2><p class="empty">${x.hwpx?'이 강의 노트는 한글(hwpx) 파일로만 올라와 있어 아직 요약하지 못했습니다. 아래에서 파일을 내려받을 수 있어요.':'이 강의의 노트 파일은 아직 폴더에 없습니다. 노트가 올라오면 요약을 추가할 수 있어요.'}</p>`;
+  }
+  h+=x.dl.length?`<div class="src"><span>강의 노트 받기</span>${x.dl.map(d=>`<a class="btn dl" href="https://drive.google.com/uc?export=download&id=${d[1]}" target="_blank" rel="noopener">⬇ ${esc(d[0])} <small>${d[2]}</small></a>`).join('')}</div>`:`<div class="src"><span>이 강의는 아직 내려받을 노트 파일이 없습니다.</span></div>`;
+  n.innerHTML=h;
+}
+
+let cur=1;
+function show(k,push){
+  const x=L.find(y=>y.n===k)||L[0];cur=x.n;
+  drawList(cur);drawPlayer(x);drawNote(x);
+  $('prev').disabled=cur===1;$('next').disabled=cur===L.length;
+  $('seen').classList.toggle('on',!!seen[cur]);
+  $('seen').textContent=seen[cur]?'✓ 들은 강의':'✓ 들은 강의로 표시';
+  if(push&&location.hash!=='#lecture-'+cur)history.replaceState(null,'','#lecture-'+cur);
+  try{localStorage.setItem('romans-last',cur)}catch(e){}
+}
+function fromHash(){const m=location.hash.match(/^#lecture-(\d+)$/);return m?+m[1]:0}
+
+$('list').addEventListener('click',e=>{const b=e.target.closest('.it');if(b){show(+b.dataset.n,1);if(innerWidth<=900)$('player').scrollIntoView({block:'start'})}});
+$('prev').addEventListener('click',()=>show(cur-1,1));
+$('next').addEventListener('click',()=>show(cur+1,1));
+$('seen').addEventListener('click',()=>{seen[cur]?delete seen[cur]:seen[cur]=1;save();show(cur)});
+addEventListener('hashchange',()=>{const k=fromHash();if(k&&k!==cur)show(k)});
+addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowLeft'&&cur>1)show(cur-1,1);if(e.key==='ArrowRight'&&cur<L.length)show(cur+1,1)});
+addEventListener('claude:export',e=>e.detail.setRows('#list',L.map(x=>({'강':x.n+'강','날짜':x.d,'본문':x.r?'롬 '+x.r:'','제목':x.t||'','영상':x.v?'https://www.youtube.com/watch?v='+x.v:'없음','요약':x.pts?x.pts.map(p=>p.replace(/<[^>]+>/g,'')).join(' / '):'','노트':x.dl.map(d=>'https://drive.google.com/uc?export=download&id='+d[1]).join(' ')}))));
+
+let start=fromHash();if(!start){try{start=+localStorage.getItem('romans-last')||1}catch(e){start=1}}
+show(start);
+}
+</script>
+</body>
+</html>
